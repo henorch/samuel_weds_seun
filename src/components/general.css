@@ -1,0 +1,72 @@
+body{
+    width:100vw;
+    height:100vh;
+}
+.main{
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffeeff;
+    margin:0px auto;
+}
+
+input{
+    height: 30px;
+    min-width: 220px;
+    margin: 20px;
+}
+
+label{
+    margin-top: 20px;
+    font-style: bold;
+}
+.ql{
+    margin: 5px;
+    display: flex;
+    justify-items: left;
+    align-items: center;
+}
+
+button{
+    background-color: blue;
+    height: 40px;
+    border: none;
+    margin: 10px;
+    width: 120px;
+    color: white;
+    border-radius: 5%;
+
+}
+.radiobtn{
+    margin-left: -20px;
+    background-color: green;
+}
+div{margin-top:10px}
+.question{
+    background-color: green;
+    min-height:60px;
+    height: fit-content;
+    width:80%;
+    display: flex;
+    flex-direction: column;
+    padding: 2px;
+    justify-content: left;
+    align-items: left;
+    font-size: 1.2em;
+}
+ul{
+    list-style: none;
+    margin-left:none;
+}
+
+li{
+    height: 20px;
+    width: 250px;
+    padding: 5px;
+    margin-bottom: 3px;
+    background-color: #ffeeff;
+    flex-direction: row;
+}
