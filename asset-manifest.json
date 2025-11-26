@@ -1,0 +1,26 @@
+{
+  "files": {
+    "main.css": "/samuel_weds_seun/static/css/main.1343e4aa.css",
+    "main.js": "/samuel_weds_seun/static/js/main.b939a812.js",
+    "static/js/453.004cc606.chunk.js": "/samuel_weds_seun/static/js/453.004cc606.chunk.js",
+    "static/media/sam.png": "/samuel_weds_seun/static/media/sam.c0ddae8d8d7d863ecab3.png",
+    "static/media/sam2.png": "/samuel_weds_seun/static/media/sam2.a9292a640b07407deb6e.png",
+    "static/media/bride3.jpeg": "/samuel_weds_seun/static/media/bride3.6fb89c257f7574e31fe1.jpeg",
+    "static/media/sam3.jpeg": "/samuel_weds_seun/static/media/sam3.830afb8e5c117ce68be4.jpeg",
+    "static/media/bride.jpeg": "/samuel_weds_seun/static/media/bride.897503f99bbcc4ec26a6.jpeg",
+    "static/media/sam4.jpeg": "/samuel_weds_seun/static/media/sam4.40c67d42bc0bcfa0fab7.jpeg",
+    "static/media/couple2.jpeg": "/samuel_weds_seun/static/media/couple2.1973986df8169a569ca0.jpeg",
+    "static/media/samuel.jpeg": "/samuel_weds_seun/static/media/samuel.db22ccde1164c6157a66.jpeg",
+    "static/media/couple.jpeg": "/samuel_weds_seun/static/media/couple.bca8cea37565ff4c59d9.jpeg",
+    "static/media/bride2.jpeg": "/samuel_weds_seun/static/media/bride2.69c0a5ba01f0fe3ebf32.jpeg",
+    "static/media/logo.svg": "/samuel_weds_seun/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/samuel_weds_seun/index.html",
+    "main.1343e4aa.css.map": "/samuel_weds_seun/static/css/main.1343e4aa.css.map",
+    "main.b939a812.js.map": "/samuel_weds_seun/static/js/main.b939a812.js.map",
+    "453.004cc606.chunk.js.map": "/samuel_weds_seun/static/js/453.004cc606.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1343e4aa.css",
+    "static/js/main.b939a812.js"
+  ]
+}
