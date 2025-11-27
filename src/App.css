@@ -24,6 +24,11 @@
   color: white;
 }
 
+.nav-drawer {
+  position: relative;
+  z-index: 5000 !important;
+}
+
 .App-link {
   color: #61dafb;
 }

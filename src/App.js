@@ -10,6 +10,7 @@ import { Link, Routes, Route } from 'react-router-dom';
 import Groom from './components/groom';
 import Bride from './components/Bride';
 import Gallery from './components/gallery';
+import LeafletMap from './components/map';
 
 // ❗ Renamed from "Route" → "AppRoutes"
 function AppRoutes() {
@@ -20,6 +21,7 @@ function AppRoutes() {
       <Route path="/groom" element={<Groom/>} />
       <Route path='/bride' element={<Bride/>}/>
       <Route path='/gallery' element={<Gallery/>}/>
+      <Route path='/map' element={<LeafletMap/>}/>
     </Routes>
   );
 }
@@ -30,12 +32,14 @@ function Nav({ toggle }) {
     { path: '/about_us', label: 'About us' },
     { path: '/groom', label: 'About the Groom'},
     {path:'/bride', label:'About the Bride'},
-    {path:'/gallery', label:'Gallery'}
+    {path:'/gallery', label:'Gallery'},
+    {path:'/map', label:'Map'}
   ];
 
   return (
     <div
-      style={{ zIndex: 0, height: '100vh', overflowY: 'auto' }}
+    className='nav-drawer'
+      style={{height: '100vh', overflowY: 'auto' }}
       onClick={toggle}
     >
       <div
@@ -102,30 +106,30 @@ function App() {
   return (
     <div className="App">
       {isOpen && (
-        <div
-          style={{
-            height: '100vh',
-            width: '90vw',
-            position: 'fixed',
-            top: 0,
-            left: 0,
-            zIndex: 1,
-            backgroundColor: 'white',
-          }}
-        >
+      <div
+  style={{
+    zIndex: 5000,
+    position: 'fixed',
+    top: 0,
+    left: 0,
+    height: '100vh',
+    width: '90vw',
+    backgroundColor: 'white',
+  }}
+>
+
           <Nav toggle={toggle} />
-          <AppRoutes />
         </div>
       )}
 
       <div
         onClick={toggle}
         style={{
+          zIndex:5000,
           padding: '10px',
           position: 'fixed',
           bottom: 10,
           right: 10,
-          zIndex: 2,
           borderRadius: 50,
           width: 40,
           height: 40,
